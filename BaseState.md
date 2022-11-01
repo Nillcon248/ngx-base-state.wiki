@@ -69,3 +69,24 @@ export abstract class MapState<TKey, TValue> extends BaseState<Map<TKey, TValue>
     }
 }
 ```
+
+Great!
+
+Then you can use your `MapState` like:
+
+``` typescript
+import { NgxState } from 'ngx-base-state';
+import { MapState } from '@my-path-to-map-state';
+import { ProductStatusEnum } from '../enums';
+
+/** Key - ProductId */
+@NgxState()
+@Injectable({
+    providedIn: 'root'
+})
+export class ProductStatusState extends MapState<number, ProductStatusEnum> {
+    constructor() {
+        super(new Map());
+    }
+}
+```
