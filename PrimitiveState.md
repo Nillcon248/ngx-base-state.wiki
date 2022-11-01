@@ -1,6 +1,10 @@
+# Description
+
 Extend your class from `PrimitiveState` to store the: `number`, `string`, `boolean`, `enum`, `type` etc...
 
 Contains all fields and methods like at `BaseState` and currently nothing else.
+
+# Examples
 
 Example of the random local state:
 
