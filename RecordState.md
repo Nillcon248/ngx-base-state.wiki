@@ -1,3 +1,5 @@
+# Description
+
 Extend your class from `RecordState` to store the `object` with the `Record` interface.
 
 Store data in `key -> value` format.
@@ -14,7 +16,7 @@ Contains all fields and methods like at `BaseState`, and also:
 | removeItem        | key: TKey                  | remove item by key from state's object                              |
 | removeAllItems    |                            | remove all items from state's object                                |
 
-Example of usage:
+# Examples
 
 bookmarked-videos.state.ts
 ``` typescript
