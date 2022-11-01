@@ -1,3 +1,5 @@
+# Description
+
 Extend your class from `ObjectState` to store the `object`.
 
 Contains all fields and methods like at `BaseState`, and also:
@@ -6,7 +8,7 @@ Contains all fields and methods like at `BaseState`, and also:
 |:----------------- |:---------------------------|:--------------------------------------------------------------------|
 | updateWithPartial | value: Partial\<T\>        | update state by merging current state with new partial object       |
 
-Examples of usage:
+# Examples
 
 user.state.ts
 ``` typescript
