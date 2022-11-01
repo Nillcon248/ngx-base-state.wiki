@@ -8,6 +8,7 @@ Contains all fields and methods like at `BaseState`, and also:
 
 Examples of usage:
 
+user.state.ts
 ``` typescript
 import { ObjectState, NgxState } from 'ngx-base-state';
 
