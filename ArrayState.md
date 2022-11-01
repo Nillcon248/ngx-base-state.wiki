@@ -1,3 +1,5 @@
+# Description
+
 Extend your class from `ArrayState` to store the `array`.
 
 Contains all fields and methods like at `BaseState`, and also:
@@ -23,7 +25,7 @@ Contains all fields and methods like at `BaseState`, and also:
 Use this method to define the unique item's id. This method will be called by the library to compare items in other different methods, like:
 **removeItem, removeItemById, updateItem**
 
-Examples of usage:
+# Examples
 
 downloaded-films.state.ts
 ``` typescript
