@@ -1,3 +1,5 @@
+# Description
+
 Base class for all kinds of states. You can create your abstract class
 based on `BaseState` to store the necessary custom data.
 
@@ -8,6 +10,8 @@ based on `BaseState` to store the necessary custom data.
 | set                | value: T (generic type)    | set new value for state                                             |
 | clear              |                            | clear value in the state                                            |
 | restoreInitialData |                            | restore initial data from the constructor.                          |
+
+# Examples
 
 If you want to store something special, you can create your abstract class based on `BaseState`!
 
