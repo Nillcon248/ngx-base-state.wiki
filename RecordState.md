@@ -31,6 +31,12 @@ export class BookmarkedFilmsState extends RecordState<string, BookmarkEnum[]> {}
 
 bookmarked-videos.service.ts
 ``` typescript
+import { Injectable } from '@angular/core';
+import { Observable, tap } from 'rxjs';
+import { BookmarkEnum } from '../../bookmark';
+import { BookmarkedFilmsApi } from '../api';
+import { BookmarkedFilmsState } from '../states';
+
 @Injectable({
     providedIn: 'root'
 })
@@ -41,6 +47,13 @@ export class BookmarkedFilmsService {
         private readonly bookmarkedFilmsApi: BookmarkedFilmsApi,
         private readonly bookmarkedFilmsState: BookmarkedFilmsState
     ) {}
+
+    public updateDictionary(): Observable<Record<string, BookmarkEnum[]>> {
+        return this.bookmarkedFilmsApi.getAsDictionary()
+            .pipe(
+                tap((data) => this.bookmarkedFilmsState.set(data))
+            );
+    }
 
     public add(kinopoiskId: string, bookmarkId: BookmarkEnum): Observable<unknown> {
         return this.bookmarkedFilmsApi.add(kinopoiskId, bookmarkId)
