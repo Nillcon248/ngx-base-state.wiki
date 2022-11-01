@@ -24,4 +24,5 @@ export class SelectedTabIndexState extends PrimitiveState<Video> {
 Right now initial config contains one parameter: "context".
 
 Context - additional description of your state which will show in ngx-base-state DevTools near the name of your state.
+
 ![context in extension](https://user-images.githubusercontent.com/28815991/199286295-a523fbc3-642f-474e-8c40-43c1ef5fb87e.png)
