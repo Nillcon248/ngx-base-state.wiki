@@ -13,7 +13,7 @@ import { Video } from '@features/video';
 
 @NgxState()
 @Injectable()
-export class SelectedTabIndexState extends PrimitiveState<Video> {
+export class SelectedTabIndexState extends PrimitiveState<number> {
     // First parameter: initial data; Second parameter: initial config;
     constructor(0, { context: 'applications page' }) {}
 }
