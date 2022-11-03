@@ -39,19 +39,16 @@ export abstract class MapState<TKey, TValue> extends BaseState<Map<TKey, TValue>
             shareReplay(1)
         );
 
-    @Action
     public setItem(key: TKey, value: TValue): void {
         this.data!.set(key, value);
         this.setNewValue(this.data);
     }
 
-    @Action
     public deleteItem(key: TKey): void {
         this.data!.delete(key);
         this.setNewValue(this.data);
     }
 
-    @Action
     public clearItems(): void {
         this.set(new Map());
     }
