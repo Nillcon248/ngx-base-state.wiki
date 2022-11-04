@@ -9,7 +9,6 @@ You can set the initial configuration for your state.
 ``` typescript
 import { Injectable } from '@angular/core';
 import { NgxState, PrimitiveState } from 'ngx-base-state';
-import { Video } from '@features/video';
 
 @NgxState()
 @Injectable()
