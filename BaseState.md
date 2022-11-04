@@ -29,13 +29,23 @@ import { BaseState, NgxState } from 'ngx-base-state';
  */
 @NgxState()
 export abstract class MapState<TKey, TValue> extends BaseState<Map<TKey, TValue>> {
-    public get dataAsArray(): TValue[] | null {
+    public get keys(): TKey[] | null {
+        return (this.data) ? [...this.data.keys()] : [];
+    }
+
+    public get values(): TValue[] | null {
         return (this.data) ? [...this.data.values()] : [];
     }
 
-    public readonly dataAsArray$: Observable<TValue[] | null> = this.data$
+    public readonly keys$: Observable<TKey[] | null> = this.data$
         .pipe(
-            map(() => this.dataAsArray),
+            map(() => this.keys),
+            shareReplay(1)
+        );
+
+    public readonly values$: Observable<TValue[] | null> = this.data$
+        .pipe(
+            map(() => this.values),
             shareReplay(1)
         );
 
