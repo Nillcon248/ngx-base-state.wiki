@@ -13,8 +13,8 @@ import { NgxState, PrimitiveState } from 'ngx-base-state';
 @NgxState()
 @Injectable()
 export class SelectedTabIndexState extends PrimitiveState<number> {
-    // First parameter: initial data; Second parameter: initial config;
     constructor() {
+        // First parameter: initial data; Second parameter: initial config;
         super(0, { context: 'applications page' });
     }
 }
